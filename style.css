@@ -1,3 +1,7 @@
+@font-face {
+    font-family: 'oye';
+    src: url(./Hugh\ is\ Life\ Personal\ Use\ .ttf);
+}
 * {
     margin: 0;
     padding: 0;
@@ -9,58 +13,52 @@ html, body{
 }
 main{
     background-color: black;
-    height: 100%;
-    width: 100%;
+    height: 100vh;
+    width: 100vw;
     display: flex;
     align-items: center;
     justify-content: center;
 }
-#c{
-    font-size: 22px;
-    text-align: center;
-}
-span{
-    color: rgb(22, 141, 196);
-    text-decoration: underline;
-}
-#b{
-    padding: 20px;
-    height: 200px;
-    width: 400px;
-    background-color: wheat;
-    border-radius: 20px;
+#outer{
+    height: 600px;
+    width: 350px;
+    background-color: #fff;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: linear-gradient(135deg, #e8d5a3 0%, #f5a0a0 50%, #e85c5c 100%);
+    overflow: hidden;
 }
 #a{
-    height: 30px;
-    margin: 15px;
-    border: 1px solid black;
-    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+    padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    
 }
-#e{
-    display: flex;
-    gap: 130px;
+#b{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(0px,160px) scale(0) rotate(90deg);
+    transition: all 2s cubic-bezier(0.4, 0, 1, 1);
+    opacity: 0;
 }
-button{
-    padding: 12px;
-    border-radius: 10px;
-    padding-left: 25px;
-    padding-right: 25px;
-    font-size: 18px;
-    font-weight: 900;
-    background-color: rgb(41, 199, 62);
+h1{
+    font-family: 'oye';
+    font-size: 50px;
+    position: relative;
+    transform: translateY(-50%);
 }
-#d{
-    margin-left: 17px;
-}
-button:hover{
-    scale: 1.05;
-}
-button:active{
-    scale: 1;
-}
-#f{
-    height: 30px;
-    border-radius: 10px;
-    width: 0%;
-    background-color: #4883db;
+#inner{
+    position: relative;
+    overflow: hidden;
+    
 }
