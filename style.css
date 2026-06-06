@@ -10,55 +10,30 @@
 html, body{
     height: 100%;
     width: 100%;
+    color: white;
+    background-color:black;
+    position: relative;
 }
-main{
-    background-color: black;
-    height: 100vh;
-    width: 100vw;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-#outer{
-    height: 600px;
-    width: 350px;
-    background-color: #fff;
-    border-radius: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    background: linear-gradient(135deg, #e8d5a3 0%, #f5a0a0 50%, #e85c5c 100%);
-    overflow: hidden;
-}
-#a{
-    height: 100%;
+div{
+    height: 120px;
     width: 100%;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid white;
+    position: relative; 
+    padding-left: 12px;
+    
+}
+div h1{
+    z-index: 9;
+}
+img{
+    height: 100px;
+    width: 100px;
     object-fit: cover;
-    border-radius: 5px;
-    padding-bottom: 40px;
-    padding-left: 20px;
-    padding-right: 20px;
-    
-}
-#b{
-    height: 50px;
-    width: 50px;
     position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(0px,160px) scale(0) rotate(90deg);
-    transition: all 2s cubic-bezier(0.4, 0, 1, 1);
+    border-radius: 5px;
     opacity: 0;
-}
-h1{
-    font-family: 'oye';
-    font-size: 50px;
-    position: relative;
-    transform: translateY(-50%);
-}
-#inner{
-    position: relative;
-    overflow: hidden;
-    
+    transform: translate(-50%,-50%);
+    pointer-events: none;
 }
